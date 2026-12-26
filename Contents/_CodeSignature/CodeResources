@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/app.asar</key>
 		<data>
-		exHsAxgTjxeWcVqpwL2+iqSFb2c=
+		0ninp7BBr5Fw6w6Qdlxfn3m8t/k=
 		</data>
 		<key>Resources/electron.icns</key>
 		<data>
@@ -163,43 +163,43 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			7fr2ekamha/Cib5UEtGhnmxw/2g=
+			Ha1z3GW0rp3+WUIalv9tbqshUsA=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"edfaf67a46a685afc289be5412d1a19e6c70ff68"</string>
+			<string>cdhash H"1dad73dc65b4ae9dfe59421a96ff6d6eab2152c0"</string>
 		</dict>
 		<key>Frameworks/WebTV Helper (Plugin).app</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			ymeP9Ti2ZxmQ9z2rPWdCOOZ5plw=
+			XrEe+FrW1V8COC14YzABrQkVMko=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"ca678ff538b6671990f73dab3d674238e679a65c"</string>
+			<string>cdhash H"5eb11ef85ad6d55f02382d78633001ad0915324a"</string>
 		</dict>
 		<key>Frameworks/WebTV Helper (Renderer).app</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			WtU1j/y8WhS+CJX5dMLVLrxfkDc=
+			/cdGmVo5X0W6BHnEDF/85JWtIgg=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"5ad5358ffcbc5a14be0895f974c2d52ebc5f9037"</string>
+			<string>cdhash H"fdc746995a395f45ba0479c40c5ffce495ad2208"</string>
 		</dict>
 		<key>Frameworks/WebTV Helper.app</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			KeDAk3lbp1Xsc50V1m3gJJxjwAc=
+			YV07jRGjP6Il/R11jyBqopjI/j8=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"29e0c093795ba755ec739d15d66de0249c63c007"</string>
+			<string>cdhash H"615d3b8d11a33fa225fd1d758f206aa298c8fe3f"</string>
 		</dict>
 		<key>Resources/app.asar</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iJht/4AderkdTCMLEXWUvnFxLdBlG7ZezEm3NJQjws8=
+			CrHv/+dElkKnlvp0AeC/ZPh9VtqXCjwItvoU9QMDXJE=
 			</data>
 		</dict>
 		<key>Resources/electron.icns</key>
